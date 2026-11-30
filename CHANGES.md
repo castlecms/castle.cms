@@ -1,7 +1,7 @@
 Changelog
 =========
 
-3.3.2 (unreleased)
+3.4.0 (2026-11-30)
 ------------------
 
 - update loading behavior for auto-scroll querylistings
