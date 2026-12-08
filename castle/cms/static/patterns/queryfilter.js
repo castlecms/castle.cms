@@ -480,8 +480,9 @@ define([
             $(selector + ' .top-total', $dom));
           $(selector + ' .bottom-total').replaceWith(
             $(selector + ' .bottom-total', $dom));
-          var $contents = $(selector + ' ul,' + selector + ' .query-listing-container');
-          var $items = $(selector + ' ul li,' + selector + ' .query-listing-container > *', $dom);
+          // ensure only root ul is targeted as articles can contain lists as well
+          var $contents = $(selector + ' > ul,' + selector + ' > .query-listing-container');
+          var $items = $(selector + ' > ul > li,' + selector + ' > .query-listing-container > *', $dom);
           $contents.append($items);
           if($contents.hasClass("pat-masonry")){
             var masonryPattern = $contents.data('pattern-masonry');
