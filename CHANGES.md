@@ -4,7 +4,7 @@ Changelog
 3.4.1 (unreleased)
 ------------------
 
-- Nothing changed yet.
+- fixes for Article querylisting display type
 
 
 3.4.0 (2026-11-30)
