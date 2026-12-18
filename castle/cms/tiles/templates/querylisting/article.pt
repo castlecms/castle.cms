@@ -2,6 +2,13 @@
 .article-separator {
   margin-bottom: 2rem;
 }
+.query-results .article-item ul,
+.query-results .article-item ol {
+  list-style: revert;
+}
+.query-results .article-item li {
+  list-style: square;
+}
 </style>
 <ul class="dt-default"
     tal:define="results view/tile/results;

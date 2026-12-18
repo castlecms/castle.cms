@@ -344,4 +344,20 @@
     profile="castle.cms:default"
   />
 
+  <genericsetup:registerProfile
+    name="3022"
+    title="CastleCMS upgrade to 3022 profile"
+    directory="profiles/3022"
+    description=""
+    provides="Products.GenericSetup.interfaces.EXTENSION"
+  />
+  <genericsetup:upgradeStep
+    title="Upgrade CastleCMS to 3.0.22"
+    description="3022 - Recompile resources for querylisting load-more list targeting"
+    source="*"
+    destination="3022"
+    handler=".upgrades.upgrade_3022"
+    profile="castle.cms:default"
+  />
+
 </configure>
