@@ -4,7 +4,7 @@ Changelog
 3.4.2 (unreleased)
 ------------------
 
-- Nothing changed yet.
+- add support for legacy Facebook plugin
 
 
 3.4.1 (2026-12-18)
